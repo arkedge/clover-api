@@ -38,6 +38,13 @@
         "patch"
       ],
       "automerge": true
+    },
+    {
+      "description": "@types/node は .nvmrc の Node と同じ major に揃える。.nvmrc の Node の major を上げるときに一緒に上げる",
+      "matchPackageNames": [
+        "@types/node"
+      ],
+      "allowedVersions": "<25"
     }
   ],
   "labels": [

@@ -14,7 +14,7 @@ import {
   Tag,
   UL,
 } from "@blueprintjs/core";
-import { Add, Document, Updated } from "@blueprintjs/icons";
+import { AddIcon, DocumentIcon, UpdatedIcon } from "@blueprintjs/icons";
 import { Code, ConnectError } from "@connectrpc/connect";
 import {
   Form,
@@ -133,10 +133,10 @@ export default function ContactDetailPage() {
           </ul>
           <ul className="bp6-text-muted">
             <li>
-              <Add title="Create Time" /> {contact.createTime}
+              <AddIcon title="Create Time" /> {contact.createTime}
             </li>
             <li>
-              <Updated title="Update Time" /> {contact.updateTime}
+              <UpdatedIcon title="Update Time" /> {contact.updateTime}
             </li>
           </ul>
           {["STATUS_PENDING", "STATUS_SCHEDULED"].includes(contact.status!) ? (
@@ -179,7 +179,7 @@ export default function ContactDetailPage() {
                 {blobFiles.map((blobFile, i) => (
                   <li key={i}>
                     <Link to={blobFile.url!}>
-                      <Document />
+                      <DocumentIcon />
                       {blobFile.filename} (
                       {formatBytes(parseInt(blobFile.size!))})
                     </Link>
