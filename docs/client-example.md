@@ -3,7 +3,7 @@
 Clover API のクライアント参考実装として、Clover UI を紹介します。
 
 Clover UI はユーザーインタフェース（UI）を備える TypeScript 製の Web アプリケーションです。
-Protocol Buffers と gRPC の TypeScript 実装として [Protobuf-ES](https://github.com/bufbuild/protobuf-es) と [Connect-ES](https://github.com/connectrpc/connect-es) を、Web アプリケーションフレームワークとして [Remix](https://remix.run/) を採用しています。
+Protocol Buffers と gRPC の TypeScript 実装として [Protobuf-ES](https://github.com/bufbuild/protobuf-es) と [Connect-ES](https://github.com/connectrpc/connect-es) を、Web アプリケーションフレームワークとして [React Router v7](https://reactrouter.com/) を採用しています。
 
 ソースコードは、GitHub リポジトリ [arkedge/clover-api](https://github.com/arkedge/clover-api) の [`client-ui` ディレクトリ](https://github.com/arkedge/clover-api/tree/main/client-ui)以下にあるので、クライアント実装の参考にしてください。
 
@@ -27,7 +27,7 @@ Protocol Buffers と gRPC の TypeScript 実装として [Protobuf-ES](https://g
 
 - `CLOVER_BASE_URL`: HTTP over TLS プロトコルの Clover の URL
 - `CLOVER_CLIENT_CERT`: クライアント証明書
-- `CLOVER_KEY`: 証明書に対応する秘密鍵
+- `CLOVER_CLIENT_KEY`: 証明書に対応する秘密鍵
 
 [認証](authentication.md)の節で説明されているとおり、これらの値はクライアントの登録時にアークエッジ・スペースの担当者から送付されます。
 
@@ -43,7 +43,7 @@ Protocol Buffers と gRPC の TypeScript 実装として [Protobuf-ES](https://g
 $ docker run \
   -e CLOVER_BASE_URL=https://clover.example.com \
   -e CLOVER_CLIENT_CERT="$(cat cert.pem)" \
-  -e CLOVER_CLIENT_KEY="$(cat key.pem)" \
+  -e CLOVER_CLIENT_KEY="$(cat secret.pem)" \
   -p 3000:3000 \
   ghcr.io/arkedge/clover-ui:latest
 ```
