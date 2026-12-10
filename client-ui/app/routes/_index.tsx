@@ -5,7 +5,7 @@ import {
   Section,
   SectionCard,
 } from "@blueprintjs/core";
-import { ChevronRight } from "@blueprintjs/icons";
+import { ChevronRightIcon } from "@blueprintjs/icons";
 import { Link, useLoaderData } from "react-router";
 import { CloverClient } from "~/.server/CloverClient";
 
@@ -33,7 +33,7 @@ export default function Index() {
                 />
                 <div className="flex w-full justify-between">
                   <span>{satellite.name}</span>
-                  <ChevronRight />
+                  <ChevronRightIcon />
                 </div>
               </Card>
             ))}
