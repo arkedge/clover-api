@@ -10,6 +10,7 @@
     "lint": "prettier --check . && eslint",
     "start": "react-router-serve ./build/server/index.js",
     "typecheck": "tsc",
+    "test:e2e": "playwright test",
     "gen:proto": "buf generate",
     "gen:licenses": "node scripts/gen-third-party-licenses.mjs"
   },
@@ -31,6 +32,7 @@
     "@bufbuild/buf": "^1.75.0",
     "@bufbuild/protoc-gen-es": "^2.17.0",
     "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.65.2",
     "@react-router/dev": "^7.18.7",
     "@react-router/fs-routes": "^7.18.7",
     "@tailwindcss/vite": "^4.3.5",
