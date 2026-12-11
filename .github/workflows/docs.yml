@@ -5,12 +5,12 @@ on:
     branches: ["main"]
     paths-ignore:
       - client-ui/**
-      - .github/workflows/client-ui.yml
+      - .github/workflows/client-ui-ci.yml
   pull_request:
     branches: ["main"]
     paths-ignore:
       - client-ui/**
-      - .github/workflows/client-ui.yml
+      - .github/workflows/client-ui-ci.yml
 
 jobs:
   build:
