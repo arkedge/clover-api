@@ -22,7 +22,7 @@ $ pnpm install
 ### `.env` ファイルの作成
 
 ```console
-$ cp .env.sample .env
+$ cp .env.example .env
 ```
 
 Clover のエンドポイントと認証情報を設定します。
