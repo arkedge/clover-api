@@ -5,3 +5,5 @@ node_modules
 /build
 .env
 /THIRD_PARTY_LICENSES.txt
+/test-results
+/playwright-report
